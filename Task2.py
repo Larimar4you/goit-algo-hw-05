@@ -12,13 +12,12 @@ def binary_search(arr, x):
         iterations = +1
         mid = (high + low) // 2
 
-        #  якщо значення посередині >= x — потенційна верхня межа
         if arr[mid] >= x:
             upper_line = arr[mid]
-            high = mid - 1  # шукаємо ще меншу підходящу
+            high = mid - 1
 
         else:
-            low = mid + 1 
+            low = mid + 1
 
     return iterations, upper_line
 
